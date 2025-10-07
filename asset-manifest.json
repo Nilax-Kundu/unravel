@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Nilax-Kundu/unravel/static/css/main.667980c5.css",
+    "main.js": "/Nilax-Kundu/unravel/static/js/main.5564bd31.js",
+    "static/js/453.ed8017f5.chunk.js": "/Nilax-Kundu/unravel/static/js/453.ed8017f5.chunk.js",
+    "index.html": "/Nilax-Kundu/unravel/index.html",
+    "main.667980c5.css.map": "/Nilax-Kundu/unravel/static/css/main.667980c5.css.map",
+    "main.5564bd31.js.map": "/Nilax-Kundu/unravel/static/js/main.5564bd31.js.map",
+    "453.ed8017f5.chunk.js.map": "/Nilax-Kundu/unravel/static/js/453.ed8017f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.667980c5.css",
+    "static/js/main.5564bd31.js"
+  ]
+}
